@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RouteMate: bus and train booking (demo)</title><link rel="stylesheet" href="style.css"></head><body>
+<header><b>RouteMate</b><nav><button id="nav-home">Book</button><button id="nav-mine">My bookings</button></nav></header>
+<p class="demo">Mock data. No real ticketing or payment.</p>
+<main><form id="search" novalidate>
+<label>Travel by<select id="mode"><option value="train">Train</option><option value="bus">Bus</option></select></label>
+<label>From<input id="from" list="stations" autocomplete="off"></label>
+<button type="button" id="swap" aria-label="Swap origin and destination">⇄</button>
+<label>To<input id="to" list="stations" autocomplete="off"></label><datalist id="stations"></datalist>
+<label>Date<input id="date" type="date"></label>
+<label>Passengers<input id="count" type="number" min="1" max="6" value="1"></label>
+<label>Class / bus type<select id="cls"></select></label>
+<button class="primary">Search</button><p id="error" class="error" role="alert"></p></form>
+<section id="view" aria-live="polite"></section></main>
+<dialog id="dialog"></dialog>
+<script src="js/data.js"></script><script src="js/logic.js"></script><script src="js/app.js"></script></body></html>

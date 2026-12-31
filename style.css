@@ -1,0 +1,19 @@
+:root{color-scheme:light;--ink:#14233b;--rail:#1f4e8c;--signal:#ffc83d;--paper:#f3f6fa;--line:#c5d0de}
+*{box-sizing:border-box}body{margin:0;font:16px/1.45 "Segoe UI",system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+header{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 4%;background:var(--ink);color:#fff;border-bottom:5px solid var(--signal);font-size:1.3rem}
+main{max-width:1000px;margin:auto;padding:16px}.demo{text-align:center;margin:6px;font-size:.85rem}
+button,input,select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);max-width:100%}
+button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}:focus-visible{outline:3px solid #e08a00;outline-offset:2px}
+.primary{background:var(--rail);border-color:var(--rail);color:#fff;font-weight:600}
+label{display:grid;gap:3px;font-size:.85rem;font-weight:600}
+form,.card,fieldset{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px;margin:0 0 12px}
+#search,fieldset,.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end}.error{color:#a11212;width:100%;margin:0;font-weight:600}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:center}
+.coach{display:grid;gap:12px;justify-content:start;overflow-x:auto;margin:10px 0}.bay{display:grid;grid-template-columns:repeat(var(--cols),64px);gap:6px;padding-bottom:8px;border-bottom:2px dashed var(--line)}
+.seat{padding:4px 0;font-size:.75rem;text-align:center}.seat small{display:block}.gap{grid-column-start:4}
+.vacant{border:2px solid #23713c}.booked{background:#c9ced6;text-decoration:line-through}.rac{background:#ffe6a3;border-style:dashed}.ladies{background:#ffd9e8;border:2px solid #a8285f}.wl{background:#f6c4b8;border-style:dotted}.seat[aria-pressed=true]{background:var(--rail);color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:8px}.legend span{border:1px solid var(--line);border-radius:4px;padding:2px 8px;font-size:.8rem}
+table{width:100%;border-collapse:collapse}td,th{border-bottom:1px solid var(--line);padding:5px;text-align:left}.scroll{overflow-x:auto}
+canvas{max-width:100%}dialog{border:1px solid var(--line);border-radius:10px;max-width:420px}
+@media(max-width:600px){#search label,#search>button{width:100%}}
+@media print{header,#search,.demo,.no-print{display:none!important}body{background:#fff}}
